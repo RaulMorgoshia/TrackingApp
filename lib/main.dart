@@ -8,7 +8,6 @@ import 'package:geolocator/geolocator.dart';
 import 'package:latlong2/latlong.dart';
 import 'package:fluttertoast/fluttertoast.dart';
 import 'package:http/http.dart' as http;
-import 'dart:ui' as ui;
 
 void main() {
   runApp(const OSMRouteApp());
@@ -695,7 +694,7 @@ class _RouteScreenState extends State<RouteScreen> with TickerProviderStateMixin
 // პროექციის შედეგი
 class _ProjResult {
   final LatLng point;
-  final double t;     // 0..1 სეგმენტზე
+  final double t;     // 0.1 სეგმენტზე
   final double dist;  // მეტრებში
   _ProjResult(this.point, this.t, this.dist);
 }
