@@ -695,7 +695,7 @@ class _RouteScreenState extends State<RouteScreen> with TickerProviderStateMixin
 class _ProjResult {
   final LatLng point;
   final double t;     // 0.1 სეგმენტზე
-  final double dist;  // მეტრებში
+  final double dist;  //  მეტრებში
   _ProjResult(this.point, this.t, this.dist);
 }
 
